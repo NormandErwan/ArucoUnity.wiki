@@ -5,9 +5,9 @@ We need a build of OpenCV (minimum version: 3.3.0) with the calib3d module and t
 A CMake project is already configured ready to be build. Run the following commands:
 
 ```bash
-cd plugin/
+cd <aruco_unity_directory>
 mkdir -p build/opencv/ && cd build/opencv/
-cmake -DCMAKE_INSTALL_PREFIX=install/ -G <generator-name> ../../3rdparty/opencv_contrib/
+cmake -DCMAKE_INSTALL_PREFIX=install/ -G <generator-name> ../3rdparty/opencv_contrib/
 cmake --build . --config Release
 ```
 
@@ -15,32 +15,32 @@ If you're not familiar with CMake generators, see this [list of generators](http
 
 Alternatively, you can follow the [opencv_contrib instructions](https://github.com/opencv/opencv_contrib).
 
-## Build the ArUco Unity plugin
+## Build the Aruco Unity plugin
 
 First, make sure Unity is closed during the installation, unless the plugin installation will fail. Configure the building solution of the ArUco Unity plugin, compile and install it by running the following commands:
 
 ```bash
-cd plugin/build/
-cmake -DCMAKE_INSTALL_PREFIX=.. -DOpenCV_DIR=../build/opencv/install/ -G <generator-name> ..
+cd <aruco_unity_directory>/build/
+cmake -DCMAKE_INSTALL_PREFIX=.. -DOpenCV_DIR=../../build/opencv/install/ -G <generator-name> ..
 cmake --build . --config Release --target INSTALL
 ```
 
-The installation will copy the plugin into the `plugin/bin/` and `plugin/lib/`. It will also copy the plugin and the OpenCV libraries to the `ArucoUnity/Assets/Plugins/` folder.
+The installation will copy the plugin into the `bin/` and `lib/` folders. It will also copy the plugin and the OpenCV libraries to the `ArucoUnity/Assets/Plugins/` folder.
 
-## Export ArUco Unity
+## Export Aruco Unity
 
 Open the `ArucoUnity/` folder in Unity. There should be no errors in the Console panel.
 
 A new entry named "ArUco Unity" is in the menu bar. Open it and select "Export package".
 
-![Export ArUco Unity package](https://raw.githubusercontent.com/NormandErwan/aruco-unity/master/docs/images/export_package.jpg)
+![Export Aruco Unity package](https://raw.githubusercontent.com/NormandErwan/aruco-unity/master/docs/images/export_package.jpg)
 
 ## Tests
 
 If you want to build and execute the tests, run the following commands:
 
 ```bash
-cd plugin/build/
+cd <aruco_unity_directory>/build/
 cmake -DBUILD_TESTS=ON ..
 ctest
 ```
