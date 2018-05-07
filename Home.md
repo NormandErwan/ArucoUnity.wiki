@@ -8,9 +8,9 @@ A typical workflow with Aruco Unity is:
 
 ## Developing
 
-If you want to edit the project, read the [Aruco Unity Architecture](https://github.com/NormandErwan/ArucoUnity/wiki/ArucoUnity-Architecture) and [Build From Sources](https://github.com/NormandErwan/ArucoUnity/wiki/Build-From-Sources) pages.
+If you want to develop on the project, read the [Aruco Unity Architecture](https://github.com/NormandErwan/ArucoUnity/wiki/ArucoUnity-Architecture) and [Build From Sources](https://github.com/NormandErwan/ArucoUnity/wiki/Build-From-Sources) pages.
 
-If you want to better understand the algorithms used in the OpenCV modules, read these tutorials: 
+To better understand the algorithms used in the OpenCV modules, read these tutorials:
 
 - [Detection of ArUco Markers](https://docs.opencv.org/master/d5/dae/tutorial_aruco_detection.html)
 - [Calibration with ArUco and ChArUco](https://docs.opencv.org/master/da/d13/tutorial_aruco_calibration.html)
